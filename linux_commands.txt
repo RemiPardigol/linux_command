@@ -1,0 +1,10 @@
+
+pour créer un nouveau dossier : mkdir <dir>
+pour créer un nouveau fichier : touch <file>
+cd .. pour revenir en arrière 
+cd <dir> : aller dans dir 
+cp : copy
+rf : "r" = recursive, "f" = force
+cp -rf dir1 dir2 : copie dir1 en dir2
+mv file dir : déplace file dans dir
+mv : change aussi le nom
