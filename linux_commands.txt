@@ -8,3 +8,8 @@ rf : "r" = recursive, "f" = force
 cp -rf dir1 dir2 : copie dir1 en dir2
 mv file dir : déplace file dans dir
 mv : change aussi le nom
+pour tracker des fichiers  dans un repo git : git add -A (A = All files)
+pour figer des fichiers : commit : git commit -m "message"
+sur github : création d'un repo distant 
+git remote add origin adresse.git pour faire le lien avec github 
+git push : pousser les modifications locales vers le repo distant 
